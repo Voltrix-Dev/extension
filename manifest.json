@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Voltrix",
+  "version": "1.0",
+  "description": "Стильный неоновый стартовый экран Voltrix",
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_icon": "icon128.png"
+  },
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  }
+}
